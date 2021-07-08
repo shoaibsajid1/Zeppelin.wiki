@@ -1,7 +1,7 @@
 
 ### Welcome to the Zep by DEX wiki!
 
-## [About Vortex](https://google.com)
+## [About Zeppelin](https://google.com)
 
 ## [Plugins](https://google.com)
 
